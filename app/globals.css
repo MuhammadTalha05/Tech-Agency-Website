@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --font-inter: "Inter";
+  --background: #021033;
+  --foreground: #f7fbff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #021033;
+  color: #f7fbff;
+  font-family: var(--font-inter), Inter, system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(97, 156, 243, 0.38);
+}
+
+.premium-bg {
+  background:
+    radial-gradient(circle at 14% 8%, rgba(97, 156, 243, 0.3), transparent 26rem),
+    radial-gradient(circle at 86% 12%, rgba(2, 84, 245, 0.28), transparent 28rem),
+    linear-gradient(135deg, #021033 0%, #031a56 55%, #012b96 100%);
+}
+
+.section-glow {
+  position: relative;
+}
+
+.section-glow::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(2, 84, 245, 0.16), transparent 24rem),
+    radial-gradient(circle at 86% 64%, rgba(97, 156, 243, 0.12), transparent 20rem);
+}
+
+.glass-panel {
+  border: 1px solid rgba(97, 156, 243, 0.22);
+  background: linear-gradient(135deg, rgba(3, 26, 86, 0.74), rgba(1, 43, 150, 0.24));
+  box-shadow: 0 24px 90px rgba(2, 84, 245, 0.18);
+  backdrop-filter: blur(18px);
+}
+
+.blue-grid {
+  background-image:
+    linear-gradient(rgba(97, 156, 243, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(97, 156, 243, 0.08) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.8), transparent 82%);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" fill="none">
+  <rect width="900" height="520" fill="#021033"/>
+  <rect x="44" y="42" width="812" height="436" rx="26" fill="#031A56" stroke="#619CF3" stroke-opacity=".35" stroke-width="2"/>
+  <rect x="78" y="80" width="170" height="360" rx="18" fill="#021033"/>
+  <rect x="104" y="114" width="88" height="12" rx="6" fill="#619CF3"/>
+  <rect x="104" y="166" width="110" height="16" rx="8" fill="#0254F5"/>
+  <rect x="104" y="216" width="92" height="14" rx="7" fill="#619CF3" fill-opacity=".65"/>
+  <rect x="104" y="264" width="118" height="14" rx="7" fill="#619CF3" fill-opacity=".45"/>
+  <rect x="104" y="312" width="74" height="14" rx="7" fill="#619CF3" fill-opacity=".45"/>
+  <rect x="280" y="82" width="240" height="128" rx="20" fill="#012B96"/>
+  <rect x="548" y="82" width="274" height="128" rx="20" fill="#012B96"/>
+  <rect x="310" y="114" width="86" height="14" rx="7" fill="#619CF3"/>
+  <rect x="310" y="148" width="144" height="28" rx="14" fill="#0254F5"/>
+  <rect x="582" y="112" width="96" height="14" rx="7" fill="#619CF3"/>
+  <path d="M584 172C628 130 670 182 710 144C740 116 768 136 798 104" stroke="#619CF3" stroke-width="8" stroke-linecap="round"/>
+  <rect x="280" y="238" width="542" height="202" rx="20" fill="#021033" stroke="#619CF3" stroke-opacity=".22"/>
+  <rect x="320" y="372" width="38" height="40" rx="10" fill="#0254F5"/>
+  <rect x="380" y="322" width="38" height="90" rx="10" fill="#619CF3"/>
+  <rect x="440" y="350" width="38" height="62" rx="10" fill="#0254F5"/>
+  <rect x="500" y="288" width="38" height="124" rx="10" fill="#619CF3"/>
+  <rect x="590" y="278" width="184" height="22" rx="11" fill="#619CF3" fill-opacity=".75"/>
+  <rect x="590" y="326" width="142" height="18" rx="9" fill="#0254F5"/>
+  <rect x="590" y="370" width="166" height="18" rx="9" fill="#619CF3" fill-opacity=".45"/>
+  <circle cx="778" cy="404" r="22" fill="#0254F5"/>
+  <circle cx="778" cy="404" r="38" stroke="#619CF3" stroke-opacity=".35" stroke-width="10"/>
+</svg>
